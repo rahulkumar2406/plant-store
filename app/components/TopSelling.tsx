@@ -23,7 +23,7 @@ export default function TopSelling() {
   return (
     <section className="px-8 py-16 bg-gray-100">
 
-      <h1 className="text-4xl font-bold mb-8">
+      <h1 className="text-4xl font-bold mb-8 text-green-900">
         Top Selling Plants
       </h1>
 

@@ -23,7 +23,7 @@ export default function TrendingPlants() {
   return (
     <section className="px-8 py-16 bg-green-50">
 
-      <h1 className="text-4xl font-bold mb-8">
+      <h1 className="text-4xl font-bold mb-8 text-green-900">
         Trending Plants
       </h1>
 

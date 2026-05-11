@@ -4,7 +4,7 @@ export default function HeroBanner() {
 
       <div className="max-w-xl">
 
-        <h1 className="text-5xl md:text-6xl font-bold leading-tight">
+        <h1 className="text-5xl md:text-6xl font-bold leading-tight text-green-900">
           Bring Nature Into Your Home
         </h1>
 

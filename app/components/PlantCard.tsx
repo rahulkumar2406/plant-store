@@ -18,11 +18,11 @@ export default function PlantCard({
         className="w-full h-64 object-cover rounded-xl"
       />
 
-      <h2 className="mt-4 text-2xl font-semibold">
+      <h2 className="mt-4 text-2xl font-semibold text-green-900">
         {name}
       </h2>
 
-      <p className="text-green-600 font-bold text-lg mt-2">
+      <p className="text-green-700 font-bold text-lg mt-2">
         ${price}
       </p>
 
